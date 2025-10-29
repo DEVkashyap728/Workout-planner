@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D1AD60E8-EBB8-4408-8334-2AB2F106903B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Workout_Planner</RootNamespace>
+    <AssemblyName>Workout_Planner</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="duration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="duration.Designer.cs">
+      <DependentUpon>duration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_regisData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_regisData.Designer.cs">
+      <DependentUpon>Admin_regisData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_home_page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_home_page.Designer.cs">
+      <DependentUpon>Admin_home_page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="feedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="feedback.Designer.cs">
+      <DependentUpon>feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin_feedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin_feedback.Designer.cs">
+      <DependentUpon>Admin_feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="regisData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="regisData.Designer.cs">
+      <DependentUpon>regisData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Performance_Endurance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Performance_Endurance.Designer.cs">
+      <DependentUpon>Performance_Endurance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Health_Specific.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Health_Specific.Designer.cs">
+      <DependentUpon>Health_Specific.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Muscle_Gain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Muscle_Gain.Designer.cs">
+      <DependentUpon>Muscle_Gain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Weight_Loss.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Weight_Loss.Designer.cs">
+      <DependentUpon>Weight_Loss.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TDiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TDiet.Designer.cs">
+      <DependentUpon>TDiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_biceps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_biceps.Designer.cs">
+      <DependentUpon>exercise_list_biceps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_triceps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_triceps.Designer.cs">
+      <DependentUpon>exercise_list_triceps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="registration.Designer.cs">
+      <DependentUpon>registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="home_page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="home_page.Designer.cs">
+      <DependentUpon>home_page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list.Designer.cs">
+      <DependentUpon>exercise_list.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BMI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BMI.Designer.cs">
+      <DependentUpon>BMI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_chest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_chest.Designer.cs">
+      <DependentUpon>exercise_list_chest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_back.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_back.Designer.cs">
+      <DependentUpon>exercise_list_back.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_shoulder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_shoulder.Designer.cs">
+      <DependentUpon>exercise_list_shoulder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="exercise_list_legs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exercise_list_legs.Designer.cs">
+      <DependentUpon>exercise_list_legs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="duration.resx">
+      <DependentUpon>duration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin_regisData.resx">
+      <DependentUpon>Admin_regisData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin_home_page.resx">
+      <DependentUpon>Admin_home_page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="feedback.resx">
+      <DependentUpon>feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin_feedback.resx">
+      <DependentUpon>Admin_feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="regisData.resx">
+      <DependentUpon>regisData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Performance_Endurance.resx">
+      <DependentUpon>Performance_Endurance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Health_Specific.resx">
+      <DependentUpon>Health_Specific.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Muscle_Gain.resx">
+      <DependentUpon>Muscle_Gain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Weight_Loss.resx">
+      <DependentUpon>Weight_Loss.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TDiet.resx">
+      <DependentUpon>TDiet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_biceps.resx">
+      <DependentUpon>exercise_list_biceps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_triceps.resx">
+      <DependentUpon>exercise_list_triceps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="registration.resx">
+      <DependentUpon>registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="home_page.resx">
+      <DependentUpon>home_page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list.resx">
+      <DependentUpon>exercise_list.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BMI.resx">
+      <DependentUpon>BMI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_chest.resx">
+      <DependentUpon>exercise_list_chest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_back.resx">
+      <DependentUpon>exercise_list_back.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_shoulder.resx">
+      <DependentUpon>exercise_list_shoulder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="exercise_list_legs.resx">
+      <DependentUpon>exercise_list_legs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
